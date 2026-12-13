@@ -8,7 +8,9 @@ Three ways to judge a driving sample:
 | AlpaJudge-RF | `hard_overall >= 0.5` |
 | combined | `combined >= THRESHOLD`, with `combined = 0` if a hard-veto law is violated in the window, else `overall - W × (soft laws violated)` |
 
-Combined settings (in `combined/combine.py`): `W = 0.25` per soft-law violation, `THRESHOLD = 0.5`.
+Combined settings (in `combined/combine.py`): `W = 0.25` per soft-law violation, `THRESHOLD = 0.698`. The threshold
+maximises balanced accuracy on our 151 NuRec samples (recall 0.41, TNR 0.96, vs 0.45 and 0.85 at 0.5). It was tuned on
+the same samples it was measured on, so expect lower on new data.
 Soft laws: NRS-484B-127-1/2/3, 600-1a/c/e, 223-1b, 413-2; every other law is a hard veto.
 
 ## Verifier

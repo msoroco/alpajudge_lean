@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 W = 0.25            # penalty per soft-law violation
-THRESHOLD = 0.5     # accept if combined >= THRESHOLD
+THRESHOLD = 0.698   # accept if combined >= THRESHOLD: maximises balanced accuracy on our 151 NuRec samples
 WINDOW_MS = 6400
 SOFT = {'NRS-484B-127-1', 'NRS-484B-127-2', 'NRS-484B-127-3', 'NRS-484B-600-1a', 'NRS-484B-600-1c', 'NRS-484B-600-1e',
         'NRS-484B-223-1b', 'NRS-484B-413-2'}   # every other law is a hard veto
