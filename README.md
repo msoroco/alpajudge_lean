@@ -6,7 +6,7 @@ Three ways to judge a driving sample:
 |---|---|
 | verifier | no formalized traffic law is violated in the 6.4 s after t0 |
 | AlpaJudge-RF | `hard_overall >= 0.5` |
-| combined | `combined >= 0.5`, with `combined = 0` if a hard-veto law is violated in the window, else `overall - 0.25 × (soft laws violated)` |
+| combined | `combined >= THRESHOLD`, with `combined = 0` if a hard-veto law is violated in the window, else `overall - W × (soft laws violated)` |
 
 Combined settings (in `combined/combine.py`): `W = 0.25` per soft-law violation, `THRESHOLD = 0.5`.
 Soft laws: NRS-484B-127-1/2/3, 600-1a/c/e, 223-1b, 413-2; every other law is a hard veto.
