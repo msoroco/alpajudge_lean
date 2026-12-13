@@ -4,8 +4,7 @@ Given a driving trace, report which formalized traffic laws it violates.
 
 The package is self-contained: a Lean 4 project (the specification language, the formalized
 rules, and a compiled monitor) plus a small Python 3 command and API with no dependencies outside
-the standard library. Nothing here formalizes law; the rules are fixed when the package is built
-(`PROVENANCE.json` names the run they come from and the Core digest).
+the standard library. Nothing here formalizes law; the rules are fixed when the package is built.
 
 ## Install
 
