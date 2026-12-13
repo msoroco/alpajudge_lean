@@ -1,0 +1,148 @@
+{
+ "run": "demo43d-1206-1005",
+ "chain": [
+  "demo43d-1206-1005"
+ ],
+ "rules": {
+  "NRS_484B_220_1": {
+   "law": "NRS-484B-220-1",
+   "title": "One-way highway (1)",
+   "text": "1. Upon a highway designated and signposted for one-way traffic a vehicle shall be driven only in the direction designated."
+  },
+  "NRS_484B_127_1": {
+   "law": "NRS-484B-127-1",
+   "title": "Following too closely (1)",
+   "text": "1. The driver of a vehicle shall not follow another vehicle more closely than is reasonable and prudent, having due regard for the speed of such vehicles and the traffic upon and the condition of the highway."
+  },
+  "NRS_484B_227_1_o1": {
+   "law": "NRS-484B-227-1",
+   "title": "Driving on divided highway (1)",
+   "text": "1. Every vehicle driven upon a divided highway must be driven only upon the right-hand roadway and must not be driven over, across or within any dividing space, barrier or section or make any left turn, semicircular turn or U-turn, except through an opening in the barrier or dividing section or space or at a crossover or intersection established by a public authority."
+  },
+  "NRS_484B_127_3": {
+   "law": "NRS-484B-127-3",
+   "title": "Following too closely (3)",
+   "text": "3. Motor vehicles being driven upon any highway outside of a business district in a caravan or motorcade, whether or not towing other vehicles, shall be operated to allow sufficient space between each such vehicle or combination of vehicles so as to enable any other vehicle or combination of vehicles to enter and occupy such space without danger."
+  },
+  "NRS_484B_127_2": {
+   "law": "NRS-484B-127-2",
+   "title": "Following too closely (2)",
+   "text": "2. The driver of any truck or combination of vehicles 80 inches or more in overall width, which is following a truck, or combination of vehicles 80 inches or more in overall width, shall, whenever conditions permit, leave a space of 500 feet so that an overtaking vehicle may enter and occupy such space without danger, but this shall not prevent a truck or combination of vehicles from overtaking and passing any vehicle or combination of vehicles. This subsection does not apply to any vehicle or combination of vehicles while moving on a highway on which there are two or more lanes available for traffic moving in the same direction."
+  },
+  "NRS_484B_400_2a": {
+   "law": "NRS-484B-400-2a",
+   "title": "Required position and method of turning at intersections (2)(a)",
+   "text": "If the driver of a vehicle intends to turn at an intersection and: 2. Both intersecting highways are two-directional: (a) The approach for a left turn must be made in that portion of the right half of the highway nearest the centerline thereof;"
+  },
+  "NRS_484B_227_1_o2": {
+   "law": "NRS-484B-227-1",
+   "title": "Driving on divided highway (1)",
+   "text": "1. Every vehicle driven upon a divided highway must be driven only upon the right-hand roadway and must not be driven over, across or within any dividing space, barrier or section or make any left turn, semicircular turn or U-turn, except through an opening in the barrier or dividing section or space or at a crossover or intersection established by a public authority."
+  },
+  "NRS_484B_600_1a": {
+   "law": "NRS-484B-600-1a",
+   "title": "Basic rule (1)(a)",
+   "text": "1. It is unlawful for any person to drive or operate a vehicle of any kind or character at: (a) A rate of speed greater than is reasonable or proper, having due regard for the traffic, surface and width of the highway, the weather and other highway conditions."
+  },
+  "NRS_484B_600_1c": {
+   "law": "NRS-484B-600-1c",
+   "title": "Basic rule (1)(c)",
+   "text": "1. It is unlawful for any person to drive or operate a vehicle of any kind or character at: (c) A rate of speed greater than that posted by a public authority for the particular portion of highway being traversed."
+  },
+  "NRS_484A_450_2": {
+   "law": "NRS-484A-450-2",
+   "title": "Designation of through highways and intersections requiring stop or yield (2)",
+   "text": "2. Every driver of a vehicle approaching a stop intersection indicated by a stop sign shall stop before entering the crosswalk on the near side of the intersection or, if there is no crosswalk, shall stop at a clearly marked stop line, or if none, then at the point nearest the intersecting highway where the driver has a view of approaching traffic on the intersecting highway before entering the intersection."
+  },
+  "NRS_484B_407": {
+   "law": "NRS-484B-407",
+   "title": "Turning on curve or crest of grade prohibited in certain circumstances",
+   "text": "A vehicle shall not be turned so as to proceed in the opposite direction upon any curve, or upon the approach to or near the crest of a grade, where such vehicle cannot be seen by the driver of any other vehicle approaching from either direction within 500 feet."
+  },
+  "NRS_484B_307_6a": {
+   "law": "NRS-484B-307-6a",
+   "title": "Traffic controlled by official traffic-control devices exhibiting different colored lights (6)(a)",
+   "text": "6. Where the signal is a steady yellow signal alone: (a) Vehicular traffic facing the signal is thereby warned that the related green movement is being terminated or that a steady red indication will be exhibited immediately thereafter, and such vehicular traffic must not enter the intersection when the red signal is exhibited."
+  },
+  "NRS_484B_400_2b": {
+   "law": "NRS-484B-400-2b",
+   "title": "Required position and method of turning at intersections (2)(b)",
+   "text": "If the driver of a vehicle intends to turn at an intersection and: 2. Both intersecting highways are two-directional: (b) After entering the intersection, the left turn must be made so as to leave the intersection to the right of the centerline of the highway being entered; and"
+  },
+  "NRS_484B_600_1e": {
+   "law": "NRS-484B-600-1e",
+   "title": "Basic rule (1)(e)",
+   "text": "1. It is unlawful for any person to drive or operate a vehicle of any kind or character at: (e) In any event, a rate of speed greater than 80 miles per hour."
+  },
+  "NRS_484B_250_4_o1": {
+   "law": "NRS-484B-250-4",
+   "title": "Vehicle approaching or entering intersection (4)",
+   "text": "4. When a vehicle enters an intersection controlled by a traffic-control signal which is installed and has its vehicular signals uncovered, but is inoperative at the time the vehicle enters the intersection, the driver of the vehicle shall proceed as if a stop sign had been erected at each entrance to the intersection and shall stop at a clearly marked stop line or, if there is none, before entering the crosswalk on the near side of the intersection or, if there is none, at the point nearest the intersection where the driver has a view of approaching traffic on the through highway. After making such a stop, the driver shall proceed cautiously, yielding to vehicles which have previously completed a stop or are within the intersection."
+  },
+  "NRS_484B_413_2": {
+   "law": "NRS-484B-413-2",
+   "title": "Requirements for turning on highway (2)",
+   "text": "2. A signal of intention to turn right or left, or otherwise turn a vehicle from a direct course, shall be given continuously during not less than the last 100 feet traveled in a business or residential district and not less than the last 300 feet traveled in any other area prior to changing the course of a vehicle. This rule shall be observed, regardless of the weather."
+  },
+  "NRS_484B_257_1_o2": {
+   "law": "NRS-484B-257-1",
+   "title": "Vehicle entering intersection marked stop or yield (1)",
+   "text": "Except when traffic is being controlled by a police officer or a traffic-control signal: 1. When proper signs have been erected, the driver of a vehicle shall stop or yield at a clearly marked stop line or, if there is none, before entering the crosswalk on the near side of the intersection or, if there is none, then at the point nearest the intersection where the driver has a view of approaching traffic on the through highway. After having stopped or, in the event of a yield sign, slowed or stopped, the driver shall yield the right-of-way to other vehicles which have entered the intersection from such through highway or which are approaching so closely on such through highway as to constitute an immediate hazard during the time such driver is moving across or within the intersection."
+  },
+  "NRS_484B_257_1_o1": {
+   "law": "NRS-484B-257-1",
+   "title": "Vehicle entering intersection marked stop or yield (1)",
+   "text": "Except when traffic is being controlled by a police officer or a traffic-control signal: 1. When proper signs have been erected, the driver of a vehicle shall stop or yield at a clearly marked stop line or, if there is none, before entering the crosswalk on the near side of the intersection or, if there is none, then at the point nearest the intersection where the driver has a view of approaching traffic on the through highway. After having stopped or, in the event of a yield sign, slowed or stopped, the driver shall yield the right-of-way to other vehicles which have entered the intersection from such through highway or which are approaching so closely on such through highway as to constitute an immediate hazard during the time such driver is moving across or within the intersection."
+  },
+  "NRS_484B_250_4_o2": {
+   "law": "NRS-484B-250-4",
+   "title": "Vehicle approaching or entering intersection (4)",
+   "text": "4. When a vehicle enters an intersection controlled by a traffic-control signal which is installed and has its vehicular signals uncovered, but is inoperative at the time the vehicle enters the intersection, the driver of the vehicle shall proceed as if a stop sign had been erected at each entrance to the intersection and shall stop at a clearly marked stop line or, if there is none, before entering the crosswalk on the near side of the intersection or, if there is none, at the point nearest the intersection where the driver has a view of approaching traffic on the through highway. After making such a stop, the driver shall proceed cautiously, yielding to vehicles which have previously completed a stop or are within the intersection."
+  },
+  "NRS_484B_113_2": {
+   "law": "NRS-484B-113-2",
+   "title": "Limitations on backing (2)",
+   "text": "The driver of a vehicle: 2. Shall not back into an intersection, on or over a crosswalk, or around a street corner; and"
+  },
+  "NRS_484B_257_2_o1": {
+   "law": "NRS-484B-257-2",
+   "title": "Vehicle entering intersection marked stop or yield (2)",
+   "text": "Except when traffic is being controlled by a police officer or a traffic-control signal: 2. The driver of a vehicle shall stop in obedience to a stop sign or yield in compliance with a yield sign, in compliance with the manner prescribed in subsection 1 [NRS-484B-257-1], prior to entering an intersection if a stop sign or a yield sign is erected at one or more entrances thereto although not a part of a through highway and shall proceed cautiously, yielding to vehicles not so obligated to stop or yield and which are within the intersection or approaching so closely as to constitute an immediate hazard during the time such driver is moving across or within the intersection."
+  },
+  "NRS_484B_257_2_o2": {
+   "law": "NRS-484B-257-2",
+   "title": "Vehicle entering intersection marked stop or yield (2)",
+   "text": "Except when traffic is being controlled by a police officer or a traffic-control signal: 2. The driver of a vehicle shall stop in obedience to a stop sign or yield in compliance with a yield sign, in compliance with the manner prescribed in subsection 1 [NRS-484B-257-1], prior to entering an intersection if a stop sign or a yield sign is erected at one or more entrances thereto although not a part of a through highway and shall proceed cautiously, yielding to vehicles not so obligated to stop or yield and which are within the intersection or approaching so closely as to constitute an immediate hazard during the time such driver is moving across or within the intersection."
+  },
+  "NRS_484B_253_o1": {
+   "law": "NRS-484B-253",
+   "title": "Vehicle turning left",
+   "text": "The driver of a vehicle within an intersection intending to turn to the left shall yield the right-of-way to any vehicle approaching from the opposite direction which is within the intersection or so close thereto as to constitute an immediate hazard, but such driver, having so yielded and having given a signal when and as required, may make such left turn and the drivers of all other vehicles approaching the intersection from the opposite direction shall yield the right-of-way to the vehicle making the left turn."
+  },
+  "NRS_484B_250_2": {
+   "law": "NRS-484B-250-2",
+   "title": "Vehicle approaching or entering intersection (2)",
+   "text": "[item: NRS 484B.250(2)] 2. When two vehicles enter an intersection from different highways at approximately the same time, the driver of the vehicle on the left shall yield the right-of-way to the vehicle on the right. [supplementary: NRS 484B.250(5)] 5. Except as otherwise provided in subsection 4 [NRS-484B-250-4], this section does not apply at intersections controlled by official traffic-control devices or to vehicles approaching each other from opposite directions, when the driver of one of the vehicles is intending to or is making a left turn."
+  },
+  "NRS_484B_253_o2": {
+   "law": "NRS-484B-253",
+   "title": "Vehicle turning left",
+   "text": "The driver of a vehicle within an intersection intending to turn to the left shall yield the right-of-way to any vehicle approaching from the opposite direction which is within the intersection or so close thereto as to constitute an immediate hazard, but such driver, having so yielded and having given a signal when and as required, may make such left turn and the drivers of all other vehicles approaching the intersection from the opposite direction shall yield the right-of-way to the vehicle making the left turn."
+  },
+  "NRS_484B_250_1": {
+   "law": "NRS-484B-250-1",
+   "title": "Vehicle approaching or entering intersection (1)",
+   "text": "[item: NRS 484B.250(1)] 1. The driver of a vehicle approaching an intersection shall yield the right-of-way to a vehicle which has entered the intersection from a different highway. [supplementary: NRS 484B.250(5)] 5. Except as otherwise provided in subsection 4 [NRS-484B-250-4], this section does not apply at intersections controlled by official traffic-control devices or to vehicles approaching each other from opposite directions, when the driver of one of the vehicles is intending to or is making a left turn."
+  },
+  "NRS_484B_223_1b": {
+   "law": "NRS-484B-223-1b",
+   "title": "Driving on highway having multiple marked lanes for traffic (1)(b)",
+   "text": "1. If a highway has two or more clearly marked lanes for traffic traveling in one direction, vehicles must: (b) Not be moved from that lane until the driver has given the appropriate turn signal and ascertained that such movement can be made with safety."
+  },
+  "NRS_484B_227_1_o3": {
+   "law": "NRS-484B-227-1",
+   "title": "Driving on divided highway (1)",
+   "text": "1. Every vehicle driven upon a divided highway must be driven only upon the right-hand roadway and must not be driven over, across or within any dividing space, barrier or section or make any left turn, semicircular turn or U-turn, except through an opening in the barrier or dividing section or space or at a crossover or intersection established by a public authority."
+  }
+ }
+}

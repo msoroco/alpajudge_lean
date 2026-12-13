@@ -1,0 +1,61 @@
+{
+ "built": "2026-12-06T16:47:23-0700",
+ "run": "demo43d-1206-1005",
+ "pipeline": "/local-scratch2/sma407/demo43d-local/pipeline/traffic-spec-agent",
+ "run_status": "awaiting_labels",
+ "chain": [
+  "demo43d-1206-1005"
+ ],
+ "rules": [
+  "NRS_484A_450_2",
+  "NRS_484B_113_2",
+  "NRS_484B_127_1",
+  "NRS_484B_127_2",
+  "NRS_484B_127_3",
+  "NRS_484B_220_1",
+  "NRS_484B_223_1b",
+  "NRS_484B_227_1_o1",
+  "NRS_484B_227_1_o2",
+  "NRS_484B_227_1_o3",
+  "NRS_484B_250_1",
+  "NRS_484B_250_2",
+  "NRS_484B_250_4_o1",
+  "NRS_484B_250_4_o2",
+  "NRS_484B_253_o1",
+  "NRS_484B_253_o2",
+  "NRS_484B_257_1_o1",
+  "NRS_484B_257_1_o2",
+  "NRS_484B_257_2_o1",
+  "NRS_484B_257_2_o2",
+  "NRS_484B_307_6a",
+  "NRS_484B_400_2a",
+  "NRS_484B_400_2b",
+  "NRS_484B_407",
+  "NRS_484B_413_2",
+  "NRS_484B_600_1a",
+  "NRS_484B_600_1c",
+  "NRS_484B_600_1e"
+ ],
+ "concepts": [
+  "drv.motion.halted",
+  "drv.motion.speed_along_carrier",
+  "drv.interaction.following",
+  "drv.motion.turning",
+  "drv.motion.heading_across_carrier",
+  "drv.motion.heading_against_carrier",
+  "drv.motion.stopping_distance",
+  "drv.motion.yawing_left",
+  "drv.interaction.overtaking",
+  "drv.motion.turned_left_since_entering",
+  "drv.motion.turning_to_reverse",
+  "drv.motion.backing",
+  "drv.lane.entering_adjacent_lane"
+ ],
+ "fenced": [
+  "drv.motion.heading_left_or_reversed_from_carrier"
+ ],
+ "git_commit": "576a6367563c5958038079d526d338451c2ba113",
+ "git_dirty": true,
+ "core_sha256": "d36a0af0921f6dbcb59d3a7c4391c266e18c700af242149f7f3713a5c6a7d33c",
+ "atoms": 142
+}
