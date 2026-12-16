@@ -11,6 +11,7 @@ see). This page explains how to write both from your own data. Terms are defined
 | `atom_ids.json` | every atom id (one id per kind of fact) | write your manifest |
 | `default_manifest.json` | a manifest with every atom `exact` | start your own manifest from it |
 | `rules.json`, `reading.json` | the packaged laws and rules | nothing; don't edit them |
+| `examples/` | six example traces with manifests and expected verdicts (NuRec and CARLA) | test your install; copy their layout |
 
 ## The trace
 

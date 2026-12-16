@@ -1,0 +1,32 @@
+{
+ "target_law": "NRS-484B-600-1c",
+ "target_verdict": "violated",
+ "verdicts": {
+  "NRS-484A-450-2": "not_applicable",
+  "NRS-484B-113-2": "unknown",
+  "NRS-484B-127-1": "not_applicable",
+  "NRS-484B-127-2": "not_applicable",
+  "NRS-484B-127-3": "not_applicable",
+  "NRS-484B-220-1": "not_applicable",
+  "NRS-484B-223-1b": "unknown",
+  "NRS-484B-227-1": "not_applicable",
+  "NRS-484B-250-1": "not_applicable",
+  "NRS-484B-250-2": "not_applicable",
+  "NRS-484B-250-4": "not_applicable",
+  "NRS-484B-253": "not_applicable",
+  "NRS-484B-257-1": "not_applicable",
+  "NRS-484B-257-2": "not_applicable",
+  "NRS-484B-307-6a": "not_applicable",
+  "NRS-484B-400-2a": "not_applicable",
+  "NRS-484B-400-2b": "not_applicable",
+  "NRS-484B-407": "unknown",
+  "NRS-484B-413-2": "violated",
+  "NRS-484B-600-1a": "violated",
+  "NRS-484B-600-1c": "violated",
+  "NRS-484B-600-1e": "compliant"
+ },
+ "window_ms": [
+  6360,
+  12760
+ ]
+}
