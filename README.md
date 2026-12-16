@@ -22,7 +22,8 @@ cd verifier && ./install.sh && cd ..
 python verifier/run.py TRACE.json --manifest MANIFEST.json --timeout 120 --jobs 4 --no-explain --json > verdicts.json
 ```
 
-Trace and manifest format: `verifier/README.md`.
+How to build traces and manifests from your own data: [`verifier/data/README.md`](verifier/data/README.md).
+How the verifier works: [`verifier/README.md`](verifier/README.md).
 
 ## AlpaJudge-RF
 
